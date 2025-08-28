@@ -1,0 +1,31 @@
+class extendsProvider extends StateNotifier<List<extendsItem>> {
+  extendsProvider() : super([]);
+
+  void addTransaction(Transaction tx) {
+    state = [...state, item];
+  }
+
+  double get totalincome{
+    double income = state
+    .where((item) => item.type == 'income')
+    .fold(0,(sum,element) => sum + element.amount);
+
+    double income = state.forEach((item) {
+        if(item.type == 'income'){
+            sum =sum + item.amount;
+        }
+    },);
+
+    return income;
+
+  }
+  double get totalincome{
+
+    return 0;
+
+  }
+  double get totalincome{
+
+    return 0;
+  }
+}
